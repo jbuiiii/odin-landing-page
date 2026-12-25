@@ -156,8 +156,9 @@ body {
   background-color: #3882F6;
   text-align: center;
   width: 96px;
-  padding: 8px;
   border-radius: 8px;
+  border: 2px solid white;
+  font-weight: bold;
 }
 
 .footer {
