@@ -1,0 +1,168 @@
+body {
+  font-family: Roboto, sans-serif;
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.header, .body .one {
+  background-color: #1F2937;
+  color: #F9FAF8;
+}
+
+.header {
+  display: flex;
+  gap: 12px;
+  padding-inline: 5vw;
+}
+
+.header .logo {
+  font-size: 24px;
+  font-weight: bold;
+  margin-right: auto;
+}
+
+.body .one {
+  display: flex;
+  height: 400px;
+  width: auto;
+  justify-content: center;
+  align-items: center;
+  gap: 12px;
+  padding-inline: 5vw;
+}
+
+.one .content {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.one .content .title {
+  font-weight: 900;
+  font-size: 48px;
+  text-wrap: wrap;
+  color: #F9FAF8
+}
+
+.one .content .text {
+  font-size: 18px;
+  color: #E5E7EB;
+}
+
+.one .content .button {
+  all: unset;
+  background-color: #3882F6;
+  text-align: center;
+  width: 96px;
+  padding: 8px;
+  border-radius: 8px;
+}
+
+.one img {
+  width: 400px;
+  height: auto;
+}
+
+.two {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 32px;
+  margin: 48px;
+}
+
+.two .title {
+  font-weight: 900;
+  font-size: 36px;
+  color: #1F2937;
+  text-align: center;
+}
+
+.container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 60px;
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  width: 150px;
+  justify-content: center;
+  align-items: center;
+}
+
+.two img {
+  width: 150px;
+  height: 150px;
+  object-fit: cover;
+  border: 5px solid #3882F6;
+  border-radius: 8px;
+}
+
+.subtext {
+  text-align: center;
+  color: gray;
+}
+
+.three {
+  padding-top: 64px;
+  padding-bottom: 64px;
+  background-color: #E5E7EB;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.quote {
+  font-size: 36px;
+  font-style: italic;
+  width: 80vw;
+  color: #1F2937;
+  font-weight: 100;
+}
+
+.author {
+  font-weight: 900;
+  align-self: flex-end;
+  font-size: 30px;
+  width: 40vw;
+}
+
+.four {
+  padding-inline: 5vw;
+  padding-block: 64px;
+}
+
+.spotlight {
+  background-color: #3882F6;
+  color: #E5E7EB;
+  padding: 48px;
+  border-radius: 8px;
+  display: flex;
+  justify-content: space-around;
+}
+
+.spotlight .title {
+  font-weight: 900;
+  font-size: 24px;
+}
+
+.spotlight .button {
+  all: unset;
+  background-color: #3882F6;
+  text-align: center;
+  width: 96px;
+  padding: 8px;
+  border-radius: 8px;
+}
+
+.footer {
+  background-color: #1F2937;
+  color: #E5E7EB;
+  text-align: center;
+  padding: 40px;
+}
